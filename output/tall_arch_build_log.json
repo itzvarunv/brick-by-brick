@@ -1,0 +1,4030 @@
+[
+ {
+  "step": 0,
+  "kind": "START",
+  "text": "shape 'tall_arch': 37 layers, 72 shell bricks, brick 200 x 100 mm, W = 37.3 N each",
+  "bricks": [
+   {
+    "id": "S0",
+    "x": 200,
+    "z": 0,
+    "row": 0,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S1",
+    "x": 1600,
+    "z": 0,
+    "row": 0,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S2",
+    "x": 201,
+    "z": 100,
+    "row": 1,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S3",
+    "x": 1599,
+    "z": 100,
+    "row": 1,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S4",
+    "x": 203,
+    "z": 200,
+    "row": 2,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S5",
+    "x": 1597,
+    "z": 200,
+    "row": 2,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S6",
+    "x": 206,
+    "z": 300,
+    "row": 3,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S7",
+    "x": 1594,
+    "z": 300,
+    "row": 3,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S8",
+    "x": 210,
+    "z": 400,
+    "row": 4,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S9",
+    "x": 1590,
+    "z": 400,
+    "row": 4,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S10",
+    "x": 215,
+    "z": 500,
+    "row": 5,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S11",
+    "x": 1585,
+    "z": 500,
+    "row": 5,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S12",
+    "x": 221,
+    "z": 600,
+    "row": 6,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S13",
+    "x": 1579,
+    "z": 600,
+    "row": 6,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S14",
+    "x": 228,
+    "z": 700,
+    "row": 7,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S15",
+    "x": 1572,
+    "z": 700,
+    "row": 7,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S16",
+    "x": 236,
+    "z": 800,
+    "row": 8,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S17",
+    "x": 1564,
+    "z": 800,
+    "row": 8,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S18",
+    "x": 245,
+    "z": 900,
+    "row": 9,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S19",
+    "x": 1555,
+    "z": 900,
+    "row": 9,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S20",
+    "x": 255,
+    "z": 1000,
+    "row": 10,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S21",
+    "x": 1545,
+    "z": 1000,
+    "row": 10,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S22",
+    "x": 266,
+    "z": 1100,
+    "row": 11,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S23",
+    "x": 1534,
+    "z": 1100,
+    "row": 11,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S24",
+    "x": 278,
+    "z": 1200,
+    "row": 12,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S25",
+    "x": 1522,
+    "z": 1200,
+    "row": 12,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S26",
+    "x": 291,
+    "z": 1300,
+    "row": 13,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S27",
+    "x": 1509,
+    "z": 1300,
+    "row": 13,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S28",
+    "x": 305,
+    "z": 1400,
+    "row": 14,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S29",
+    "x": 1495,
+    "z": 1400,
+    "row": 14,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S30",
+    "x": 320,
+    "z": 1500,
+    "row": 15,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S31",
+    "x": 1480,
+    "z": 1500,
+    "row": 15,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S32",
+    "x": 336,
+    "z": 1600,
+    "row": 16,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S33",
+    "x": 1464,
+    "z": 1600,
+    "row": 16,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S34",
+    "x": 353,
+    "z": 1700,
+    "row": 17,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S35",
+    "x": 1447,
+    "z": 1700,
+    "row": 17,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S36",
+    "x": 371,
+    "z": 1800,
+    "row": 18,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S37",
+    "x": 1429,
+    "z": 1800,
+    "row": 18,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S38",
+    "x": 390,
+    "z": 1900,
+    "row": 19,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S39",
+    "x": 1410,
+    "z": 1900,
+    "row": 19,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S40",
+    "x": 410,
+    "z": 2000,
+    "row": 20,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S41",
+    "x": 1390,
+    "z": 2000,
+    "row": 20,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S42",
+    "x": 431,
+    "z": 2100,
+    "row": 21,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S43",
+    "x": 1369,
+    "z": 2100,
+    "row": 21,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S44",
+    "x": 453,
+    "z": 2200,
+    "row": 22,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S45",
+    "x": 1347,
+    "z": 2200,
+    "row": 22,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S46",
+    "x": 476,
+    "z": 2300,
+    "row": 23,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S47",
+    "x": 1324,
+    "z": 2300,
+    "row": 23,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S48",
+    "x": 500,
+    "z": 2400,
+    "row": 24,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S49",
+    "x": 1300,
+    "z": 2400,
+    "row": 24,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S50",
+    "x": 525,
+    "z": 2500,
+    "row": 25,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S51",
+    "x": 1275,
+    "z": 2500,
+    "row": 25,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S52",
+    "x": 551,
+    "z": 2600,
+    "row": 26,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S53",
+    "x": 1249,
+    "z": 2600,
+    "row": 26,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S54",
+    "x": 578,
+    "z": 2700,
+    "row": 27,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S55",
+    "x": 1222,
+    "z": 2700,
+    "row": 27,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S56",
+    "x": 606,
+    "z": 2800,
+    "row": 28,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S57",
+    "x": 1194,
+    "z": 2800,
+    "row": 28,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S58",
+    "x": 635,
+    "z": 2900,
+    "row": 29,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S59",
+    "x": 1165,
+    "z": 2900,
+    "row": 29,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S60",
+    "x": 665,
+    "z": 3000,
+    "row": 30,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S61",
+    "x": 1135,
+    "z": 3000,
+    "row": 30,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S62",
+    "x": 696,
+    "z": 3100,
+    "row": 31,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S63",
+    "x": 1104,
+    "z": 3100,
+    "row": 31,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S64",
+    "x": 728,
+    "z": 3200,
+    "row": 32,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S65",
+    "x": 1072,
+    "z": 3200,
+    "row": 32,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S66",
+    "x": 800,
+    "z": 3300,
+    "row": 33,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S67",
+    "x": 1000,
+    "z": 3300,
+    "row": 33,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S68",
+    "x": 800,
+    "z": 3400,
+    "row": 34,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S69",
+    "x": 1000,
+    "z": 3400,
+    "row": 34,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S70",
+    "x": 900,
+    "z": 3500,
+    "row": 35,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   },
+   {
+    "id": "S71",
+    "x": 900,
+    "z": 3600,
+    "row": 36,
+    "w": 200,
+    "h": 100,
+    "kind": "structure"
+   }
+  ]
+ },
+ {
+  "step": 1,
+  "kind": "FINAL_CHECK",
+  "text": "PASS - finished structure stands on its own",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 2,
+  "kind": "BASE",
+  "text": "base confirmed: 2 bricks on ground, footprint x = 200..1800 mm",
+  "bricks": [
+   "S0",
+   "S1"
+  ]
+ },
+ {
+  "step": 3,
+  "kind": "PLACE",
+  "text": "brick S0 at x = 200 mm, layer 0",
+  "brick": {
+   "id": "S0",
+   "x": 200,
+   "z": 0,
+   "row": 0,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 4,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 5,
+  "kind": "PLACE",
+  "text": "brick S1 at x = 1600 mm, layer 0",
+  "brick": {
+   "id": "S1",
+   "x": 1600,
+   "z": 0,
+   "row": 0,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 6,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 7,
+  "kind": "PLACE",
+  "text": "brick S2 at x = 201 mm, layer 1",
+  "brick": {
+   "id": "S2",
+   "x": 201,
+   "z": 100,
+   "row": 1,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 8,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 9,
+  "kind": "PLACE",
+  "text": "brick S3 at x = 1599 mm, layer 1",
+  "brick": {
+   "id": "S3",
+   "x": 1599,
+   "z": 100,
+   "row": 1,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 10,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 11,
+  "kind": "PLACE",
+  "text": "brick S4 at x = 203 mm, layer 2",
+  "brick": {
+   "id": "S4",
+   "x": 203,
+   "z": 200,
+   "row": 2,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 12,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 13,
+  "kind": "PLACE",
+  "text": "brick S5 at x = 1597 mm, layer 2",
+  "brick": {
+   "id": "S5",
+   "x": 1597,
+   "z": 200,
+   "row": 2,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 14,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 15,
+  "kind": "PLACE",
+  "text": "brick S6 at x = 206 mm, layer 3",
+  "brick": {
+   "id": "S6",
+   "x": 206,
+   "z": 300,
+   "row": 3,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 16,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 17,
+  "kind": "PLACE",
+  "text": "brick S7 at x = 1594 mm, layer 3",
+  "brick": {
+   "id": "S7",
+   "x": 1594,
+   "z": 300,
+   "row": 3,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 18,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 19,
+  "kind": "PLACE",
+  "text": "brick S8 at x = 210 mm, layer 4",
+  "brick": {
+   "id": "S8",
+   "x": 210,
+   "z": 400,
+   "row": 4,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 20,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 21,
+  "kind": "PLACE",
+  "text": "brick S9 at x = 1590 mm, layer 4",
+  "brick": {
+   "id": "S9",
+   "x": 1590,
+   "z": 400,
+   "row": 4,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 22,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 23,
+  "kind": "PLACE",
+  "text": "brick S10 at x = 215 mm, layer 5",
+  "brick": {
+   "id": "S10",
+   "x": 215,
+   "z": 500,
+   "row": 5,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 24,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 25,
+  "kind": "PLACE",
+  "text": "brick S11 at x = 1585 mm, layer 5",
+  "brick": {
+   "id": "S11",
+   "x": 1585,
+   "z": 500,
+   "row": 5,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 26,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 27,
+  "kind": "PLACE",
+  "text": "brick S12 at x = 221 mm, layer 6",
+  "brick": {
+   "id": "S12",
+   "x": 221,
+   "z": 600,
+   "row": 6,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 28,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 29,
+  "kind": "PLACE",
+  "text": "brick S13 at x = 1579 mm, layer 6",
+  "brick": {
+   "id": "S13",
+   "x": 1579,
+   "z": 600,
+   "row": 6,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 30,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 31,
+  "kind": "PLACE",
+  "text": "brick S14 at x = 228 mm, layer 7",
+  "brick": {
+   "id": "S14",
+   "x": 228,
+   "z": 700,
+   "row": 7,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 32,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 33,
+  "kind": "PLACE",
+  "text": "brick S15 at x = 1572 mm, layer 7",
+  "brick": {
+   "id": "S15",
+   "x": 1572,
+   "z": 700,
+   "row": 7,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 34,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 35,
+  "kind": "PLACE",
+  "text": "brick S16 at x = 236 mm, layer 8",
+  "brick": {
+   "id": "S16",
+   "x": 236,
+   "z": 800,
+   "row": 8,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 36,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 37,
+  "kind": "PLACE",
+  "text": "brick S17 at x = 1564 mm, layer 8",
+  "brick": {
+   "id": "S17",
+   "x": 1564,
+   "z": 800,
+   "row": 8,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 38,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 39,
+  "kind": "PLACE",
+  "text": "brick S18 at x = 245 mm, layer 9",
+  "brick": {
+   "id": "S18",
+   "x": 245,
+   "z": 900,
+   "row": 9,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 40,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 41,
+  "kind": "PLACE",
+  "text": "brick S19 at x = 1555 mm, layer 9",
+  "brick": {
+   "id": "S19",
+   "x": 1555,
+   "z": 900,
+   "row": 9,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 42,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 43,
+  "kind": "PLACE",
+  "text": "brick S20 at x = 255 mm, layer 10",
+  "brick": {
+   "id": "S20",
+   "x": 255,
+   "z": 1000,
+   "row": 10,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 44,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 45,
+  "kind": "PLACE",
+  "text": "brick S21 at x = 1545 mm, layer 10",
+  "brick": {
+   "id": "S21",
+   "x": 1545,
+   "z": 1000,
+   "row": 10,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 46,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 47,
+  "kind": "PLACE",
+  "text": "brick S22 at x = 266 mm, layer 11",
+  "brick": {
+   "id": "S22",
+   "x": 266,
+   "z": 1100,
+   "row": 11,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 48,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 49,
+  "kind": "PLACE",
+  "text": "brick S23 at x = 1534 mm, layer 11",
+  "brick": {
+   "id": "S23",
+   "x": 1534,
+   "z": 1100,
+   "row": 11,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 50,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 51,
+  "kind": "PLACE",
+  "text": "brick S24 at x = 278 mm, layer 12",
+  "brick": {
+   "id": "S24",
+   "x": 278,
+   "z": 1200,
+   "row": 12,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 52,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 53,
+  "kind": "PLACE",
+  "text": "brick S25 at x = 1522 mm, layer 12",
+  "brick": {
+   "id": "S25",
+   "x": 1522,
+   "z": 1200,
+   "row": 12,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 54,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 55,
+  "kind": "PLACE",
+  "text": "brick S26 at x = 291 mm, layer 13",
+  "brick": {
+   "id": "S26",
+   "x": 291,
+   "z": 1300,
+   "row": 13,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 56,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 57,
+  "kind": "PLACE",
+  "text": "brick S27 at x = 1509 mm, layer 13",
+  "brick": {
+   "id": "S27",
+   "x": 1509,
+   "z": 1300,
+   "row": 13,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 58,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 59,
+  "kind": "PLACE",
+  "text": "brick S28 at x = 305 mm, layer 14",
+  "brick": {
+   "id": "S28",
+   "x": 305,
+   "z": 1400,
+   "row": 14,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 60,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 61,
+  "kind": "PLACE",
+  "text": "brick S29 at x = 1495 mm, layer 14",
+  "brick": {
+   "id": "S29",
+   "x": 1495,
+   "z": 1400,
+   "row": 14,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 62,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 63,
+  "kind": "PLACE",
+  "text": "brick S30 at x = 320 mm, layer 15",
+  "brick": {
+   "id": "S30",
+   "x": 320,
+   "z": 1500,
+   "row": 15,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 64,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 65,
+  "kind": "PLACE",
+  "text": "brick S31 at x = 1480 mm, layer 15",
+  "brick": {
+   "id": "S31",
+   "x": 1480,
+   "z": 1500,
+   "row": 15,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 66,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 67,
+  "kind": "PLACE",
+  "text": "brick S32 at x = 336 mm, layer 16",
+  "brick": {
+   "id": "S32",
+   "x": 336,
+   "z": 1600,
+   "row": 16,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 68,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 69,
+  "kind": "PLACE",
+  "text": "brick S33 at x = 1464 mm, layer 16",
+  "brick": {
+   "id": "S33",
+   "x": 1464,
+   "z": 1600,
+   "row": 16,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 70,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 71,
+  "kind": "PLACE",
+  "text": "brick S34 at x = 353 mm, layer 17",
+  "brick": {
+   "id": "S34",
+   "x": 353,
+   "z": 1700,
+   "row": 17,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 72,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 73,
+  "kind": "PLACE",
+  "text": "brick S35 at x = 1447 mm, layer 17",
+  "brick": {
+   "id": "S35",
+   "x": 1447,
+   "z": 1700,
+   "row": 17,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 74,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 75,
+  "kind": "PLACE",
+  "text": "brick S36 at x = 371 mm, layer 18",
+  "brick": {
+   "id": "S36",
+   "x": 371,
+   "z": 1800,
+   "row": 18,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 76,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 77,
+  "kind": "PLACE",
+  "text": "brick S37 at x = 1429 mm, layer 18",
+  "brick": {
+   "id": "S37",
+   "x": 1429,
+   "z": 1800,
+   "row": 18,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 78,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 79,
+  "kind": "PLACE",
+  "text": "brick S38 at x = 390 mm, layer 19",
+  "brick": {
+   "id": "S38",
+   "x": 390,
+   "z": 1900,
+   "row": 19,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 80,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 81,
+  "kind": "PLACE",
+  "text": "brick S39 at x = 1410 mm, layer 19",
+  "brick": {
+   "id": "S39",
+   "x": 1410,
+   "z": 1900,
+   "row": 19,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 82,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 83,
+  "kind": "PLACE",
+  "text": "brick S40 at x = 410 mm, layer 20",
+  "brick": {
+   "id": "S40",
+   "x": 410,
+   "z": 2000,
+   "row": 20,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 84,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 85,
+  "kind": "PLACE",
+  "text": "brick S41 at x = 1390 mm, layer 20",
+  "brick": {
+   "id": "S41",
+   "x": 1390,
+   "z": 2000,
+   "row": 20,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 86,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 87,
+  "kind": "PLACE",
+  "text": "brick S42 at x = 431 mm, layer 21",
+  "brick": {
+   "id": "S42",
+   "x": 431,
+   "z": 2100,
+   "row": 21,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 88,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 89,
+  "kind": "PLACE",
+  "text": "brick S43 at x = 1369 mm, layer 21",
+  "brick": {
+   "id": "S43",
+   "x": 1369,
+   "z": 2100,
+   "row": 21,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 90,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 91,
+  "kind": "PLACE",
+  "text": "brick S44 at x = 453 mm, layer 22",
+  "brick": {
+   "id": "S44",
+   "x": 453,
+   "z": 2200,
+   "row": 22,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 92,
+  "kind": "CHECK",
+  "text": "UNSTABLE - unsupported: S44 (missing 9.2 N)",
+  "feasible": false,
+  "failing": [
+   "S44"
+  ]
+ },
+ {
+  "step": 93,
+  "kind": "SUPPORT",
+  "text": "pillar of 22 bricks under S44 at x = 631 mm (stands on ground)",
+  "for_brick": "S44",
+  "support": "pillar",
+  "bricks": [
+   {
+    "id": "P0",
+    "x": 631,
+    "z": 0,
+    "row": 0,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P1",
+    "x": 631,
+    "z": 100,
+    "row": 1,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P2",
+    "x": 631,
+    "z": 200,
+    "row": 2,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P3",
+    "x": 631,
+    "z": 300,
+    "row": 3,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P4",
+    "x": 631,
+    "z": 400,
+    "row": 4,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P5",
+    "x": 631,
+    "z": 500,
+    "row": 5,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P6",
+    "x": 631,
+    "z": 600,
+    "row": 6,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P7",
+    "x": 631,
+    "z": 700,
+    "row": 7,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P8",
+    "x": 631,
+    "z": 800,
+    "row": 8,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P9",
+    "x": 631,
+    "z": 900,
+    "row": 9,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P10",
+    "x": 631,
+    "z": 1000,
+    "row": 10,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P11",
+    "x": 631,
+    "z": 1100,
+    "row": 11,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P12",
+    "x": 631,
+    "z": 1200,
+    "row": 12,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P13",
+    "x": 631,
+    "z": 1300,
+    "row": 13,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P14",
+    "x": 631,
+    "z": 1400,
+    "row": 14,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P15",
+    "x": 631,
+    "z": 1500,
+    "row": 15,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P16",
+    "x": 631,
+    "z": 1600,
+    "row": 16,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P17",
+    "x": 631,
+    "z": 1700,
+    "row": 17,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P18",
+    "x": 631,
+    "z": 1800,
+    "row": 18,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P19",
+    "x": 631,
+    "z": 1900,
+    "row": 19,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P20",
+    "x": 631,
+    "z": 2000,
+    "row": 20,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P21",
+    "x": 631,
+    "z": 2100,
+    "row": 21,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   }
+  ]
+ },
+ {
+  "step": 94,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 95,
+  "kind": "PLACE",
+  "text": "brick S45 at x = 1347 mm, layer 22",
+  "brick": {
+   "id": "S45",
+   "x": 1347,
+   "z": 2200,
+   "row": 22,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 96,
+  "kind": "CHECK",
+  "text": "UNSTABLE - unsupported: S45 (missing 9.2 N)",
+  "feasible": false,
+  "failing": [
+   "S45"
+  ]
+ },
+ {
+  "step": 97,
+  "kind": "SUPPORT",
+  "text": "pillar of 22 bricks under S45 at x = 1169 mm (stands on ground)",
+  "for_brick": "S45",
+  "support": "pillar",
+  "bricks": [
+   {
+    "id": "P22",
+    "x": 1169,
+    "z": 0,
+    "row": 0,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P23",
+    "x": 1169,
+    "z": 100,
+    "row": 1,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P24",
+    "x": 1169,
+    "z": 200,
+    "row": 2,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P25",
+    "x": 1169,
+    "z": 300,
+    "row": 3,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P26",
+    "x": 1169,
+    "z": 400,
+    "row": 4,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P27",
+    "x": 1169,
+    "z": 500,
+    "row": 5,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P28",
+    "x": 1169,
+    "z": 600,
+    "row": 6,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P29",
+    "x": 1169,
+    "z": 700,
+    "row": 7,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P30",
+    "x": 1169,
+    "z": 800,
+    "row": 8,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P31",
+    "x": 1169,
+    "z": 900,
+    "row": 9,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P32",
+    "x": 1169,
+    "z": 1000,
+    "row": 10,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P33",
+    "x": 1169,
+    "z": 1100,
+    "row": 11,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P34",
+    "x": 1169,
+    "z": 1200,
+    "row": 12,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P35",
+    "x": 1169,
+    "z": 1300,
+    "row": 13,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P36",
+    "x": 1169,
+    "z": 1400,
+    "row": 14,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P37",
+    "x": 1169,
+    "z": 1500,
+    "row": 15,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P38",
+    "x": 1169,
+    "z": 1600,
+    "row": 16,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P39",
+    "x": 1169,
+    "z": 1700,
+    "row": 17,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P40",
+    "x": 1169,
+    "z": 1800,
+    "row": 18,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P41",
+    "x": 1169,
+    "z": 1900,
+    "row": 19,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P42",
+    "x": 1169,
+    "z": 2000,
+    "row": 20,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P43",
+    "x": 1169,
+    "z": 2100,
+    "row": 21,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   }
+  ]
+ },
+ {
+  "step": 98,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 99,
+  "kind": "PLACE",
+  "text": "brick S46 at x = 476 mm, layer 23",
+  "brick": {
+   "id": "S46",
+   "x": 476,
+   "z": 2300,
+   "row": 23,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 100,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 101,
+  "kind": "PLACE",
+  "text": "brick S47 at x = 1324 mm, layer 23",
+  "brick": {
+   "id": "S47",
+   "x": 1324,
+   "z": 2300,
+   "row": 23,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 102,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 103,
+  "kind": "PLACE",
+  "text": "brick S48 at x = 500 mm, layer 24",
+  "brick": {
+   "id": "S48",
+   "x": 500,
+   "z": 2400,
+   "row": 24,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 104,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 105,
+  "kind": "PLACE",
+  "text": "brick S49 at x = 1300 mm, layer 24",
+  "brick": {
+   "id": "S49",
+   "x": 1300,
+   "z": 2400,
+   "row": 24,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 106,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 107,
+  "kind": "PLACE",
+  "text": "brick S50 at x = 525 mm, layer 25",
+  "brick": {
+   "id": "S50",
+   "x": 525,
+   "z": 2500,
+   "row": 25,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 108,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 109,
+  "kind": "PLACE",
+  "text": "brick S51 at x = 1275 mm, layer 25",
+  "brick": {
+   "id": "S51",
+   "x": 1275,
+   "z": 2500,
+   "row": 25,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 110,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 111,
+  "kind": "PLACE",
+  "text": "brick S52 at x = 551 mm, layer 26",
+  "brick": {
+   "id": "S52",
+   "x": 551,
+   "z": 2600,
+   "row": 26,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 112,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 113,
+  "kind": "PLACE",
+  "text": "brick S53 at x = 1249 mm, layer 26",
+  "brick": {
+   "id": "S53",
+   "x": 1249,
+   "z": 2600,
+   "row": 26,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 114,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 115,
+  "kind": "PLACE",
+  "text": "brick S54 at x = 578 mm, layer 27",
+  "brick": {
+   "id": "S54",
+   "x": 578,
+   "z": 2700,
+   "row": 27,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 116,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 117,
+  "kind": "PLACE",
+  "text": "brick S55 at x = 1222 mm, layer 27",
+  "brick": {
+   "id": "S55",
+   "x": 1222,
+   "z": 2700,
+   "row": 27,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 118,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 119,
+  "kind": "PLACE",
+  "text": "brick S56 at x = 606 mm, layer 28",
+  "brick": {
+   "id": "S56",
+   "x": 606,
+   "z": 2800,
+   "row": 28,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 120,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 121,
+  "kind": "PLACE",
+  "text": "brick S57 at x = 1194 mm, layer 28",
+  "brick": {
+   "id": "S57",
+   "x": 1194,
+   "z": 2800,
+   "row": 28,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 122,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 123,
+  "kind": "PLACE",
+  "text": "brick S58 at x = 635 mm, layer 29",
+  "brick": {
+   "id": "S58",
+   "x": 635,
+   "z": 2900,
+   "row": 29,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 124,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 125,
+  "kind": "PLACE",
+  "text": "brick S59 at x = 1165 mm, layer 29",
+  "brick": {
+   "id": "S59",
+   "x": 1165,
+   "z": 2900,
+   "row": 29,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 126,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 127,
+  "kind": "PLACE",
+  "text": "brick S60 at x = 665 mm, layer 30",
+  "brick": {
+   "id": "S60",
+   "x": 665,
+   "z": 3000,
+   "row": 30,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 128,
+  "kind": "CHECK",
+  "text": "UNSTABLE - unsupported: S60 (missing 37.3 N)",
+  "feasible": false,
+  "failing": [
+   "S60"
+  ]
+ },
+ {
+  "step": 129,
+  "kind": "SUPPORT",
+  "text": "pillar of 30 bricks under S60 at x = 835 mm (stands on ground)",
+  "for_brick": "S60",
+  "support": "pillar",
+  "bricks": [
+   {
+    "id": "P44",
+    "x": 835,
+    "z": 0,
+    "row": 0,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P45",
+    "x": 835,
+    "z": 100,
+    "row": 1,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P46",
+    "x": 835,
+    "z": 200,
+    "row": 2,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P47",
+    "x": 835,
+    "z": 300,
+    "row": 3,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P48",
+    "x": 835,
+    "z": 400,
+    "row": 4,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P49",
+    "x": 835,
+    "z": 500,
+    "row": 5,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P50",
+    "x": 835,
+    "z": 600,
+    "row": 6,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P51",
+    "x": 835,
+    "z": 700,
+    "row": 7,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P52",
+    "x": 835,
+    "z": 800,
+    "row": 8,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P53",
+    "x": 835,
+    "z": 900,
+    "row": 9,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P54",
+    "x": 835,
+    "z": 1000,
+    "row": 10,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P55",
+    "x": 835,
+    "z": 1100,
+    "row": 11,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P56",
+    "x": 835,
+    "z": 1200,
+    "row": 12,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P57",
+    "x": 835,
+    "z": 1300,
+    "row": 13,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P58",
+    "x": 835,
+    "z": 1400,
+    "row": 14,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P59",
+    "x": 835,
+    "z": 1500,
+    "row": 15,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P60",
+    "x": 835,
+    "z": 1600,
+    "row": 16,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P61",
+    "x": 835,
+    "z": 1700,
+    "row": 17,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P62",
+    "x": 835,
+    "z": 1800,
+    "row": 18,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P63",
+    "x": 835,
+    "z": 1900,
+    "row": 19,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P64",
+    "x": 835,
+    "z": 2000,
+    "row": 20,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P65",
+    "x": 835,
+    "z": 2100,
+    "row": 21,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P66",
+    "x": 835,
+    "z": 2200,
+    "row": 22,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P67",
+    "x": 835,
+    "z": 2300,
+    "row": 23,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P68",
+    "x": 835,
+    "z": 2400,
+    "row": 24,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P69",
+    "x": 835,
+    "z": 2500,
+    "row": 25,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P70",
+    "x": 835,
+    "z": 2600,
+    "row": 26,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P71",
+    "x": 835,
+    "z": 2700,
+    "row": 27,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P72",
+    "x": 835,
+    "z": 2800,
+    "row": 28,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   },
+   {
+    "id": "P73",
+    "x": 835,
+    "z": 2900,
+    "row": 29,
+    "w": 200,
+    "h": 100,
+    "kind": "pillar"
+   }
+  ]
+ },
+ {
+  "step": 130,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 131,
+  "kind": "PLACE",
+  "text": "brick S61 at x = 1135 mm, layer 30",
+  "brick": {
+   "id": "S61",
+   "x": 1135,
+   "z": 3000,
+   "row": 30,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 132,
+  "kind": "CHECK",
+  "text": "UNSTABLE - unsupported: S61 (missing 37.3 N)",
+  "feasible": false,
+  "failing": [
+   "S61"
+  ]
+ },
+ {
+  "step": 133,
+  "kind": "SUPPORT",
+  "text": "no room for a pillar -> centering column under S61: 30 blocks, head spans x = 1035..1165 mm (stands on ground)",
+  "for_brick": "S61",
+  "support": "centering",
+  "bricks": [
+   {
+    "id": "C29",
+    "x": 1035,
+    "z": 0,
+    "row": 0,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C28",
+    "x": 1035,
+    "z": 100,
+    "row": 1,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C27",
+    "x": 1035,
+    "z": 200,
+    "row": 2,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C26",
+    "x": 1035,
+    "z": 300,
+    "row": 3,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C25",
+    "x": 1035,
+    "z": 400,
+    "row": 4,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C24",
+    "x": 1035,
+    "z": 500,
+    "row": 5,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C23",
+    "x": 1035,
+    "z": 600,
+    "row": 6,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C22",
+    "x": 1035,
+    "z": 700,
+    "row": 7,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C21",
+    "x": 1035,
+    "z": 800,
+    "row": 8,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C20",
+    "x": 1035,
+    "z": 900,
+    "row": 9,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C19",
+    "x": 1035,
+    "z": 1000,
+    "row": 10,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C18",
+    "x": 1035,
+    "z": 1100,
+    "row": 11,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C17",
+    "x": 1035,
+    "z": 1200,
+    "row": 12,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C16",
+    "x": 1035,
+    "z": 1300,
+    "row": 13,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C15",
+    "x": 1035,
+    "z": 1400,
+    "row": 14,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C14",
+    "x": 1035,
+    "z": 1500,
+    "row": 15,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C13",
+    "x": 1035,
+    "z": 1600,
+    "row": 16,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C12",
+    "x": 1035,
+    "z": 1700,
+    "row": 17,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C11",
+    "x": 1035,
+    "z": 1800,
+    "row": 18,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C10",
+    "x": 1035,
+    "z": 1900,
+    "row": 19,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C9",
+    "x": 1035,
+    "z": 2000,
+    "row": 20,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C8",
+    "x": 1035,
+    "z": 2100,
+    "row": 21,
+    "w": 134,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C7",
+    "x": 1035,
+    "z": 2200,
+    "row": 22,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C6",
+    "x": 1035,
+    "z": 2300,
+    "row": 23,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C5",
+    "x": 1035,
+    "z": 2400,
+    "row": 24,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C4",
+    "x": 1035,
+    "z": 2500,
+    "row": 25,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C3",
+    "x": 1035,
+    "z": 2600,
+    "row": 26,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C2",
+    "x": 1035,
+    "z": 2700,
+    "row": 27,
+    "w": 165,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C1",
+    "x": 1035,
+    "z": 2800,
+    "row": 28,
+    "w": 159,
+    "h": 100,
+    "kind": "centering"
+   },
+   {
+    "id": "C0",
+    "x": 1035,
+    "z": 2900,
+    "row": 29,
+    "w": 130,
+    "h": 100,
+    "kind": "centering"
+   }
+  ]
+ },
+ {
+  "step": 134,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 135,
+  "kind": "PLACE",
+  "text": "brick S62 at x = 696 mm, layer 31",
+  "brick": {
+   "id": "S62",
+   "x": 696,
+   "z": 3100,
+   "row": 31,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 136,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 137,
+  "kind": "PLACE",
+  "text": "brick S63 at x = 1104 mm, layer 31",
+  "brick": {
+   "id": "S63",
+   "x": 1104,
+   "z": 3100,
+   "row": 31,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 138,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 139,
+  "kind": "PLACE",
+  "text": "brick S64 at x = 728 mm, layer 32",
+  "brick": {
+   "id": "S64",
+   "x": 728,
+   "z": 3200,
+   "row": 32,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 140,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 141,
+  "kind": "PLACE",
+  "text": "brick S65 at x = 1072 mm, layer 32",
+  "brick": {
+   "id": "S65",
+   "x": 1072,
+   "z": 3200,
+   "row": 32,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 142,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 143,
+  "kind": "PLACE",
+  "text": "brick S66 at x = 800 mm, layer 33",
+  "brick": {
+   "id": "S66",
+   "x": 800,
+   "z": 3300,
+   "row": 33,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 144,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 145,
+  "kind": "PLACE",
+  "text": "brick S67 at x = 1000 mm, layer 33",
+  "brick": {
+   "id": "S67",
+   "x": 1000,
+   "z": 3300,
+   "row": 33,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 146,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 147,
+  "kind": "PLACE",
+  "text": "brick S68 at x = 800 mm, layer 34",
+  "brick": {
+   "id": "S68",
+   "x": 800,
+   "z": 3400,
+   "row": 34,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 148,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 149,
+  "kind": "PLACE",
+  "text": "brick S69 at x = 1000 mm, layer 34",
+  "brick": {
+   "id": "S69",
+   "x": 1000,
+   "z": 3400,
+   "row": 34,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 150,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 151,
+  "kind": "PLACE",
+  "text": "brick S70 at x = 900 mm, layer 35",
+  "brick": {
+   "id": "S70",
+   "x": 900,
+   "z": 3500,
+   "row": 35,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 152,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 153,
+  "kind": "PLACE",
+  "text": "brick S71 at x = 900 mm, layer 36",
+  "brick": {
+   "id": "S71",
+   "x": 900,
+   "z": 3600,
+   "row": 36,
+   "w": 200,
+   "h": 100,
+   "kind": "structure"
+  }
+ },
+ {
+  "step": 154,
+  "kind": "CHECK",
+  "text": "stable",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 155,
+  "kind": "REMOVE",
+  "text": "removed support brick C0 - still stable",
+  "brick": "C0",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 156,
+  "kind": "REMOVE",
+  "text": "removed support brick C1 - still stable",
+  "brick": "C1",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 157,
+  "kind": "REMOVE",
+  "text": "removed support brick C2 - still stable",
+  "brick": "C2",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 158,
+  "kind": "REMOVE",
+  "text": "removed support brick C3 - still stable",
+  "brick": "C3",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 159,
+  "kind": "REMOVE",
+  "text": "removed support brick C4 - still stable",
+  "brick": "C4",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 160,
+  "kind": "REMOVE",
+  "text": "removed support brick C5 - still stable",
+  "brick": "C5",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 161,
+  "kind": "REMOVE",
+  "text": "removed support brick C6 - still stable",
+  "brick": "C6",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 162,
+  "kind": "REMOVE",
+  "text": "removed support brick C7 - still stable",
+  "brick": "C7",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 163,
+  "kind": "REMOVE",
+  "text": "removed support brick C8 - still stable",
+  "brick": "C8",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 164,
+  "kind": "REMOVE",
+  "text": "removed support brick C9 - still stable",
+  "brick": "C9",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 165,
+  "kind": "REMOVE",
+  "text": "removed support brick C10 - still stable",
+  "brick": "C10",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 166,
+  "kind": "REMOVE",
+  "text": "removed support brick C11 - still stable",
+  "brick": "C11",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 167,
+  "kind": "REMOVE",
+  "text": "removed support brick C12 - still stable",
+  "brick": "C12",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 168,
+  "kind": "REMOVE",
+  "text": "removed support brick C13 - still stable",
+  "brick": "C13",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 169,
+  "kind": "REMOVE",
+  "text": "removed support brick C14 - still stable",
+  "brick": "C14",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 170,
+  "kind": "REMOVE",
+  "text": "removed support brick C15 - still stable",
+  "brick": "C15",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 171,
+  "kind": "REMOVE",
+  "text": "removed support brick C16 - still stable",
+  "brick": "C16",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 172,
+  "kind": "REMOVE",
+  "text": "removed support brick C17 - still stable",
+  "brick": "C17",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 173,
+  "kind": "REMOVE",
+  "text": "removed support brick C18 - still stable",
+  "brick": "C18",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 174,
+  "kind": "REMOVE",
+  "text": "removed support brick C19 - still stable",
+  "brick": "C19",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 175,
+  "kind": "REMOVE",
+  "text": "removed support brick C20 - still stable",
+  "brick": "C20",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 176,
+  "kind": "REMOVE",
+  "text": "removed support brick C21 - still stable",
+  "brick": "C21",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 177,
+  "kind": "REMOVE",
+  "text": "removed support brick C22 - still stable",
+  "brick": "C22",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 178,
+  "kind": "REMOVE",
+  "text": "removed support brick C23 - still stable",
+  "brick": "C23",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 179,
+  "kind": "REMOVE",
+  "text": "removed support brick C24 - still stable",
+  "brick": "C24",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 180,
+  "kind": "REMOVE",
+  "text": "removed support brick C25 - still stable",
+  "brick": "C25",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 181,
+  "kind": "REMOVE",
+  "text": "removed support brick C26 - still stable",
+  "brick": "C26",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 182,
+  "kind": "REMOVE",
+  "text": "removed support brick C27 - still stable",
+  "brick": "C27",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 183,
+  "kind": "REMOVE",
+  "text": "removed support brick C28 - still stable",
+  "brick": "C28",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 184,
+  "kind": "REMOVE",
+  "text": "removed support brick C29 - still stable",
+  "brick": "C29",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 185,
+  "kind": "REMOVE",
+  "text": "removed support brick P73 - still stable",
+  "brick": "P73",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 186,
+  "kind": "REMOVE",
+  "text": "removed support brick P72 - still stable",
+  "brick": "P72",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 187,
+  "kind": "REMOVE",
+  "text": "removed support brick P71 - still stable",
+  "brick": "P71",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 188,
+  "kind": "REMOVE",
+  "text": "removed support brick P70 - still stable",
+  "brick": "P70",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 189,
+  "kind": "REMOVE",
+  "text": "removed support brick P69 - still stable",
+  "brick": "P69",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 190,
+  "kind": "REMOVE",
+  "text": "removed support brick P68 - still stable",
+  "brick": "P68",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 191,
+  "kind": "REMOVE",
+  "text": "removed support brick P67 - still stable",
+  "brick": "P67",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 192,
+  "kind": "REMOVE",
+  "text": "removed support brick P66 - still stable",
+  "brick": "P66",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 193,
+  "kind": "REMOVE",
+  "text": "removed support brick P65 - still stable",
+  "brick": "P65",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 194,
+  "kind": "REMOVE",
+  "text": "removed support brick P64 - still stable",
+  "brick": "P64",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 195,
+  "kind": "REMOVE",
+  "text": "removed support brick P63 - still stable",
+  "brick": "P63",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 196,
+  "kind": "REMOVE",
+  "text": "removed support brick P62 - still stable",
+  "brick": "P62",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 197,
+  "kind": "REMOVE",
+  "text": "removed support brick P61 - still stable",
+  "brick": "P61",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 198,
+  "kind": "REMOVE",
+  "text": "removed support brick P60 - still stable",
+  "brick": "P60",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 199,
+  "kind": "REMOVE",
+  "text": "removed support brick P59 - still stable",
+  "brick": "P59",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 200,
+  "kind": "REMOVE",
+  "text": "removed support brick P58 - still stable",
+  "brick": "P58",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 201,
+  "kind": "REMOVE",
+  "text": "removed support brick P57 - still stable",
+  "brick": "P57",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 202,
+  "kind": "REMOVE",
+  "text": "removed support brick P56 - still stable",
+  "brick": "P56",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 203,
+  "kind": "REMOVE",
+  "text": "removed support brick P55 - still stable",
+  "brick": "P55",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 204,
+  "kind": "REMOVE",
+  "text": "removed support brick P54 - still stable",
+  "brick": "P54",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 205,
+  "kind": "REMOVE",
+  "text": "removed support brick P53 - still stable",
+  "brick": "P53",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 206,
+  "kind": "REMOVE",
+  "text": "removed support brick P52 - still stable",
+  "brick": "P52",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 207,
+  "kind": "REMOVE",
+  "text": "removed support brick P51 - still stable",
+  "brick": "P51",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 208,
+  "kind": "REMOVE",
+  "text": "removed support brick P50 - still stable",
+  "brick": "P50",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 209,
+  "kind": "REMOVE",
+  "text": "removed support brick P49 - still stable",
+  "brick": "P49",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 210,
+  "kind": "REMOVE",
+  "text": "removed support brick P48 - still stable",
+  "brick": "P48",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 211,
+  "kind": "REMOVE",
+  "text": "removed support brick P47 - still stable",
+  "brick": "P47",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 212,
+  "kind": "REMOVE",
+  "text": "removed support brick P46 - still stable",
+  "brick": "P46",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 213,
+  "kind": "REMOVE",
+  "text": "removed support brick P45 - still stable",
+  "brick": "P45",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 214,
+  "kind": "REMOVE",
+  "text": "removed support brick P44 - still stable",
+  "brick": "P44",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 215,
+  "kind": "REMOVE",
+  "text": "removed support brick P43 - still stable",
+  "brick": "P43",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 216,
+  "kind": "REMOVE",
+  "text": "removed support brick P42 - still stable",
+  "brick": "P42",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 217,
+  "kind": "REMOVE",
+  "text": "removed support brick P41 - still stable",
+  "brick": "P41",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 218,
+  "kind": "REMOVE",
+  "text": "removed support brick P40 - still stable",
+  "brick": "P40",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 219,
+  "kind": "REMOVE",
+  "text": "removed support brick P39 - still stable",
+  "brick": "P39",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 220,
+  "kind": "REMOVE",
+  "text": "removed support brick P38 - still stable",
+  "brick": "P38",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 221,
+  "kind": "REMOVE",
+  "text": "removed support brick P37 - still stable",
+  "brick": "P37",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 222,
+  "kind": "REMOVE",
+  "text": "removed support brick P36 - still stable",
+  "brick": "P36",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 223,
+  "kind": "REMOVE",
+  "text": "removed support brick P35 - still stable",
+  "brick": "P35",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 224,
+  "kind": "REMOVE",
+  "text": "removed support brick P34 - still stable",
+  "brick": "P34",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 225,
+  "kind": "REMOVE",
+  "text": "removed support brick P33 - still stable",
+  "brick": "P33",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 226,
+  "kind": "REMOVE",
+  "text": "removed support brick P32 - still stable",
+  "brick": "P32",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 227,
+  "kind": "REMOVE",
+  "text": "removed support brick P31 - still stable",
+  "brick": "P31",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 228,
+  "kind": "REMOVE",
+  "text": "removed support brick P30 - still stable",
+  "brick": "P30",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 229,
+  "kind": "REMOVE",
+  "text": "removed support brick P29 - still stable",
+  "brick": "P29",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 230,
+  "kind": "REMOVE",
+  "text": "removed support brick P28 - still stable",
+  "brick": "P28",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 231,
+  "kind": "REMOVE",
+  "text": "removed support brick P27 - still stable",
+  "brick": "P27",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 232,
+  "kind": "REMOVE",
+  "text": "removed support brick P26 - still stable",
+  "brick": "P26",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 233,
+  "kind": "REMOVE",
+  "text": "removed support brick P25 - still stable",
+  "brick": "P25",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 234,
+  "kind": "REMOVE",
+  "text": "removed support brick P24 - still stable",
+  "brick": "P24",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 235,
+  "kind": "REMOVE",
+  "text": "removed support brick P23 - still stable",
+  "brick": "P23",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 236,
+  "kind": "REMOVE",
+  "text": "removed support brick P22 - still stable",
+  "brick": "P22",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 237,
+  "kind": "REMOVE",
+  "text": "removed support brick P21 - still stable",
+  "brick": "P21",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 238,
+  "kind": "REMOVE",
+  "text": "removed support brick P20 - still stable",
+  "brick": "P20",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 239,
+  "kind": "REMOVE",
+  "text": "removed support brick P19 - still stable",
+  "brick": "P19",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 240,
+  "kind": "REMOVE",
+  "text": "removed support brick P18 - still stable",
+  "brick": "P18",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 241,
+  "kind": "REMOVE",
+  "text": "removed support brick P17 - still stable",
+  "brick": "P17",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 242,
+  "kind": "REMOVE",
+  "text": "removed support brick P16 - still stable",
+  "brick": "P16",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 243,
+  "kind": "REMOVE",
+  "text": "removed support brick P15 - still stable",
+  "brick": "P15",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 244,
+  "kind": "REMOVE",
+  "text": "removed support brick P14 - still stable",
+  "brick": "P14",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 245,
+  "kind": "REMOVE",
+  "text": "removed support brick P13 - still stable",
+  "brick": "P13",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 246,
+  "kind": "REMOVE",
+  "text": "removed support brick P12 - still stable",
+  "brick": "P12",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 247,
+  "kind": "REMOVE",
+  "text": "removed support brick P11 - still stable",
+  "brick": "P11",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 248,
+  "kind": "REMOVE",
+  "text": "removed support brick P10 - still stable",
+  "brick": "P10",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 249,
+  "kind": "REMOVE",
+  "text": "removed support brick P9 - still stable",
+  "brick": "P9",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 250,
+  "kind": "REMOVE",
+  "text": "removed support brick P8 - still stable",
+  "brick": "P8",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 251,
+  "kind": "REMOVE",
+  "text": "removed support brick P7 - still stable",
+  "brick": "P7",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 252,
+  "kind": "REMOVE",
+  "text": "removed support brick P6 - still stable",
+  "brick": "P6",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 253,
+  "kind": "REMOVE",
+  "text": "removed support brick P5 - still stable",
+  "brick": "P5",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 254,
+  "kind": "REMOVE",
+  "text": "removed support brick P4 - still stable",
+  "brick": "P4",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 255,
+  "kind": "REMOVE",
+  "text": "removed support brick P3 - still stable",
+  "brick": "P3",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 256,
+  "kind": "REMOVE",
+  "text": "removed support brick P2 - still stable",
+  "brick": "P2",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 257,
+  "kind": "REMOVE",
+  "text": "removed support brick P1 - still stable",
+  "brick": "P1",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 258,
+  "kind": "REMOVE",
+  "text": "removed support brick P0 - still stable",
+  "brick": "P0",
+  "feasible": true,
+  "failing": []
+ },
+ {
+  "step": 259,
+  "kind": "DONE",
+  "text": "complete: 72 shell bricks; 3 pillars + 1 centering columns (104 temporary blocks) used and removed"
+ }
+]

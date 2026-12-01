@@ -1,0 +1,74 @@
+step    0 | START       | shape 'pointed_arch': 27 layers, 50 shell bricks, brick 200 x 100 mm, W = 37.3 N each
+step    1 | FINAL_CHECK | PASS - finished structure stands on its own
+step    2 | BASE        | base confirmed: 2 bricks on ground, footprint x = 401..1599 mm
+step    3 | PLACE       | brick S0 at x = 401 mm, layer 0
+step    4 | CHECK       | stable
+step    5 | PLACE       | brick S1 at x = 1399 mm, layer 0
+step    6 | CHECK       | stable
+step    7 | PLACE       | brick S2 at x = 407 mm, layer 1
+step    8 | CHECK       | stable
+step    9 | PLACE       | brick S3 at x = 1393 mm, layer 1
+step   10 | CHECK       | stable
+step   11 | PLACE       | brick S4 at x = 414 mm, layer 2
+step   12 | CHECK       | stable
+step   13 | PLACE       | brick S5 at x = 1386 mm, layer 2
+step   14 | CHECK       | stable
+step   15 | PLACE       | brick S6 at x = 424 mm, layer 3
+step   16 | CHECK       | stable
+step   17 | PLACE       | brick S7 at x = 1376 mm, layer 3
+step   18 | CHECK       | stable
+step   19 | PLACE       | brick S8 at x = 435 mm, layer 4
+step   20 | CHECK       | stable
+step   21 | PLACE       | brick S9 at x = 1365 mm, layer 4
+step   22 | CHECK       | stable
+step   23 | PLACE       | brick S10 at x = 447 mm, layer 5
+step   24 | CHECK       | stable
+step   25 | PLACE       | brick S11 at x = 1353 mm, layer 5
+step   26 | CHECK       | stable
+step   27 | PLACE       | brick S12 at x = 461 mm, layer 6
+step   28 | CHECK       | stable
+step   29 | PLACE       | brick S13 at x = 1339 mm, layer 6
+step   30 | CHECK       | stable
+step   31 | PLACE       | brick S14 at x = 475 mm, layer 7
+step   32 | CHECK       | stable
+step   33 | PLACE       | brick S15 at x = 1325 mm, layer 7
+step   34 | CHECK       | stable
+step   35 | PLACE       | brick S16 at x = 490 mm, layer 8
+step   36 | CHECK       | stable
+step   37 | PLACE       | brick S17 at x = 1310 mm, layer 8
+step   38 | CHECK       | stable
+step   39 | PLACE       | brick S18 at x = 507 mm, layer 9
+step   40 | CHECK       | stable
+step   41 | PLACE       | brick S19 at x = 1293 mm, layer 9
+step   42 | CHECK       | stable
+step   43 | PLACE       | brick S20 at x = 524 mm, layer 10
+step   44 | CHECK       | stable
+step   45 | PLACE       | brick S21 at x = 1276 mm, layer 10
+step   46 | CHECK       | stable
+step   47 | PLACE       | brick S22 at x = 542 mm, layer 11
+step   48 | CHECK       | stable
+step   49 | PLACE       | brick S23 at x = 1258 mm, layer 11
+step   50 | CHECK       | stable
+step   51 | PLACE       | brick S24 at x = 561 mm, layer 12
+step   52 | CHECK       | stable
+step   53 | PLACE       | brick S25 at x = 1239 mm, layer 12
+step   54 | CHECK       | stable
+step   55 | PLACE       | brick S26 at x = 581 mm, layer 13
+step   56 | CHECK       | stable
+step   57 | PLACE       | brick S27 at x = 1219 mm, layer 13
+step   58 | CHECK       | stable
+step   59 | PLACE       | brick S28 at x = 602 mm, layer 14
+step   60 | CHECK       | stable
+step   61 | PLACE       | brick S29 at x = 1198 mm, layer 14
+step   62 | CHECK       | stable
+step   63 | PLACE       | brick S30 at x = 623 mm, layer 15
+step   64 | CHECK       | stable
+step   65 | PLACE       | brick S31 at x = 1177 mm, layer 15
+step   66 | CHECK       | stable
+step   67 | PLACE       | brick S32 at x = 645 mm, layer 16
+step   68 | CHECK       | UNSTABLE - unsupported: S32 (missing 34.4 N)
+step   69 | SUPPORT     | pillar of 16 bricks under S32 at x = 823 mm (stands on ground)
+step   70 | CHECK       | stable
+step   71 | PLACE       | brick S33 at x = 1155 mm, layer 16
+step   72 | CHECK       | UNSTABLE - unsupported: S33 (missing 34.4 N)
+step   73 | ABORT       | no room for a pillar under S33

@@ -1,0 +1,260 @@
+step    0 | START       | shape 'tall_arch': 37 layers, 72 shell bricks, brick 200 x 100 mm, W = 37.3 N each
+step    1 | FINAL_CHECK | PASS - finished structure stands on its own
+step    2 | BASE        | base confirmed: 2 bricks on ground, footprint x = 200..1800 mm
+step    3 | PLACE       | brick S0 at x = 200 mm, layer 0
+step    4 | CHECK       | stable
+step    5 | PLACE       | brick S1 at x = 1600 mm, layer 0
+step    6 | CHECK       | stable
+step    7 | PLACE       | brick S2 at x = 201 mm, layer 1
+step    8 | CHECK       | stable
+step    9 | PLACE       | brick S3 at x = 1599 mm, layer 1
+step   10 | CHECK       | stable
+step   11 | PLACE       | brick S4 at x = 203 mm, layer 2
+step   12 | CHECK       | stable
+step   13 | PLACE       | brick S5 at x = 1597 mm, layer 2
+step   14 | CHECK       | stable
+step   15 | PLACE       | brick S6 at x = 206 mm, layer 3
+step   16 | CHECK       | stable
+step   17 | PLACE       | brick S7 at x = 1594 mm, layer 3
+step   18 | CHECK       | stable
+step   19 | PLACE       | brick S8 at x = 210 mm, layer 4
+step   20 | CHECK       | stable
+step   21 | PLACE       | brick S9 at x = 1590 mm, layer 4
+step   22 | CHECK       | stable
+step   23 | PLACE       | brick S10 at x = 215 mm, layer 5
+step   24 | CHECK       | stable
+step   25 | PLACE       | brick S11 at x = 1585 mm, layer 5
+step   26 | CHECK       | stable
+step   27 | PLACE       | brick S12 at x = 221 mm, layer 6
+step   28 | CHECK       | stable
+step   29 | PLACE       | brick S13 at x = 1579 mm, layer 6
+step   30 | CHECK       | stable
+step   31 | PLACE       | brick S14 at x = 228 mm, layer 7
+step   32 | CHECK       | stable
+step   33 | PLACE       | brick S15 at x = 1572 mm, layer 7
+step   34 | CHECK       | stable
+step   35 | PLACE       | brick S16 at x = 236 mm, layer 8
+step   36 | CHECK       | stable
+step   37 | PLACE       | brick S17 at x = 1564 mm, layer 8
+step   38 | CHECK       | stable
+step   39 | PLACE       | brick S18 at x = 245 mm, layer 9
+step   40 | CHECK       | stable
+step   41 | PLACE       | brick S19 at x = 1555 mm, layer 9
+step   42 | CHECK       | stable
+step   43 | PLACE       | brick S20 at x = 255 mm, layer 10
+step   44 | CHECK       | stable
+step   45 | PLACE       | brick S21 at x = 1545 mm, layer 10
+step   46 | CHECK       | stable
+step   47 | PLACE       | brick S22 at x = 266 mm, layer 11
+step   48 | CHECK       | stable
+step   49 | PLACE       | brick S23 at x = 1534 mm, layer 11
+step   50 | CHECK       | stable
+step   51 | PLACE       | brick S24 at x = 278 mm, layer 12
+step   52 | CHECK       | stable
+step   53 | PLACE       | brick S25 at x = 1522 mm, layer 12
+step   54 | CHECK       | stable
+step   55 | PLACE       | brick S26 at x = 291 mm, layer 13
+step   56 | CHECK       | stable
+step   57 | PLACE       | brick S27 at x = 1509 mm, layer 13
+step   58 | CHECK       | stable
+step   59 | PLACE       | brick S28 at x = 305 mm, layer 14
+step   60 | CHECK       | stable
+step   61 | PLACE       | brick S29 at x = 1495 mm, layer 14
+step   62 | CHECK       | stable
+step   63 | PLACE       | brick S30 at x = 320 mm, layer 15
+step   64 | CHECK       | stable
+step   65 | PLACE       | brick S31 at x = 1480 mm, layer 15
+step   66 | CHECK       | stable
+step   67 | PLACE       | brick S32 at x = 336 mm, layer 16
+step   68 | CHECK       | stable
+step   69 | PLACE       | brick S33 at x = 1464 mm, layer 16
+step   70 | CHECK       | stable
+step   71 | PLACE       | brick S34 at x = 353 mm, layer 17
+step   72 | CHECK       | stable
+step   73 | PLACE       | brick S35 at x = 1447 mm, layer 17
+step   74 | CHECK       | stable
+step   75 | PLACE       | brick S36 at x = 371 mm, layer 18
+step   76 | CHECK       | stable
+step   77 | PLACE       | brick S37 at x = 1429 mm, layer 18
+step   78 | CHECK       | stable
+step   79 | PLACE       | brick S38 at x = 390 mm, layer 19
+step   80 | CHECK       | stable
+step   81 | PLACE       | brick S39 at x = 1410 mm, layer 19
+step   82 | CHECK       | stable
+step   83 | PLACE       | brick S40 at x = 410 mm, layer 20
+step   84 | CHECK       | stable
+step   85 | PLACE       | brick S41 at x = 1390 mm, layer 20
+step   86 | CHECK       | stable
+step   87 | PLACE       | brick S42 at x = 431 mm, layer 21
+step   88 | CHECK       | stable
+step   89 | PLACE       | brick S43 at x = 1369 mm, layer 21
+step   90 | CHECK       | stable
+step   91 | PLACE       | brick S44 at x = 453 mm, layer 22
+step   92 | CHECK       | UNSTABLE - unsupported: S44 (missing 9.2 N)
+step   93 | SUPPORT     | pillar of 22 bricks under S44 at x = 631 mm (stands on ground)
+step   94 | CHECK       | stable
+step   95 | PLACE       | brick S45 at x = 1347 mm, layer 22
+step   96 | CHECK       | UNSTABLE - unsupported: S45 (missing 9.2 N)
+step   97 | SUPPORT     | pillar of 22 bricks under S45 at x = 1169 mm (stands on ground)
+step   98 | CHECK       | stable
+step   99 | PLACE       | brick S46 at x = 476 mm, layer 23
+step  100 | CHECK       | stable
+step  101 | PLACE       | brick S47 at x = 1324 mm, layer 23
+step  102 | CHECK       | stable
+step  103 | PLACE       | brick S48 at x = 500 mm, layer 24
+step  104 | CHECK       | stable
+step  105 | PLACE       | brick S49 at x = 1300 mm, layer 24
+step  106 | CHECK       | stable
+step  107 | PLACE       | brick S50 at x = 525 mm, layer 25
+step  108 | CHECK       | stable
+step  109 | PLACE       | brick S51 at x = 1275 mm, layer 25
+step  110 | CHECK       | stable
+step  111 | PLACE       | brick S52 at x = 551 mm, layer 26
+step  112 | CHECK       | stable
+step  113 | PLACE       | brick S53 at x = 1249 mm, layer 26
+step  114 | CHECK       | stable
+step  115 | PLACE       | brick S54 at x = 578 mm, layer 27
+step  116 | CHECK       | stable
+step  117 | PLACE       | brick S55 at x = 1222 mm, layer 27
+step  118 | CHECK       | stable
+step  119 | PLACE       | brick S56 at x = 606 mm, layer 28
+step  120 | CHECK       | stable
+step  121 | PLACE       | brick S57 at x = 1194 mm, layer 28
+step  122 | CHECK       | stable
+step  123 | PLACE       | brick S58 at x = 635 mm, layer 29
+step  124 | CHECK       | stable
+step  125 | PLACE       | brick S59 at x = 1165 mm, layer 29
+step  126 | CHECK       | stable
+step  127 | PLACE       | brick S60 at x = 665 mm, layer 30
+step  128 | CHECK       | UNSTABLE - unsupported: S60 (missing 37.3 N)
+step  129 | SUPPORT     | pillar of 30 bricks under S60 at x = 835 mm (stands on ground)
+step  130 | CHECK       | stable
+step  131 | PLACE       | brick S61 at x = 1135 mm, layer 30
+step  132 | CHECK       | UNSTABLE - unsupported: S61 (missing 37.3 N)
+step  133 | SUPPORT     | no room for a pillar -> centering column under S61: 30 blocks, head spans x = 1035..1165 mm (stands on ground)
+step  134 | CHECK       | stable
+step  135 | PLACE       | brick S62 at x = 696 mm, layer 31
+step  136 | CHECK       | stable
+step  137 | PLACE       | brick S63 at x = 1104 mm, layer 31
+step  138 | CHECK       | stable
+step  139 | PLACE       | brick S64 at x = 728 mm, layer 32
+step  140 | CHECK       | stable
+step  141 | PLACE       | brick S65 at x = 1072 mm, layer 32
+step  142 | CHECK       | stable
+step  143 | PLACE       | brick S66 at x = 800 mm, layer 33
+step  144 | CHECK       | stable
+step  145 | PLACE       | brick S67 at x = 1000 mm, layer 33
+step  146 | CHECK       | stable
+step  147 | PLACE       | brick S68 at x = 800 mm, layer 34
+step  148 | CHECK       | stable
+step  149 | PLACE       | brick S69 at x = 1000 mm, layer 34
+step  150 | CHECK       | stable
+step  151 | PLACE       | brick S70 at x = 900 mm, layer 35
+step  152 | CHECK       | stable
+step  153 | PLACE       | brick S71 at x = 900 mm, layer 36
+step  154 | CHECK       | stable
+step  155 | REMOVE      | removed support brick C0 - still stable
+step  156 | REMOVE      | removed support brick C1 - still stable
+step  157 | REMOVE      | removed support brick C2 - still stable
+step  158 | REMOVE      | removed support brick C3 - still stable
+step  159 | REMOVE      | removed support brick C4 - still stable
+step  160 | REMOVE      | removed support brick C5 - still stable
+step  161 | REMOVE      | removed support brick C6 - still stable
+step  162 | REMOVE      | removed support brick C7 - still stable
+step  163 | REMOVE      | removed support brick C8 - still stable
+step  164 | REMOVE      | removed support brick C9 - still stable
+step  165 | REMOVE      | removed support brick C10 - still stable
+step  166 | REMOVE      | removed support brick C11 - still stable
+step  167 | REMOVE      | removed support brick C12 - still stable
+step  168 | REMOVE      | removed support brick C13 - still stable
+step  169 | REMOVE      | removed support brick C14 - still stable
+step  170 | REMOVE      | removed support brick C15 - still stable
+step  171 | REMOVE      | removed support brick C16 - still stable
+step  172 | REMOVE      | removed support brick C17 - still stable
+step  173 | REMOVE      | removed support brick C18 - still stable
+step  174 | REMOVE      | removed support brick C19 - still stable
+step  175 | REMOVE      | removed support brick C20 - still stable
+step  176 | REMOVE      | removed support brick C21 - still stable
+step  177 | REMOVE      | removed support brick C22 - still stable
+step  178 | REMOVE      | removed support brick C23 - still stable
+step  179 | REMOVE      | removed support brick C24 - still stable
+step  180 | REMOVE      | removed support brick C25 - still stable
+step  181 | REMOVE      | removed support brick C26 - still stable
+step  182 | REMOVE      | removed support brick C27 - still stable
+step  183 | REMOVE      | removed support brick C28 - still stable
+step  184 | REMOVE      | removed support brick C29 - still stable
+step  185 | REMOVE      | removed support brick P73 - still stable
+step  186 | REMOVE      | removed support brick P72 - still stable
+step  187 | REMOVE      | removed support brick P71 - still stable
+step  188 | REMOVE      | removed support brick P70 - still stable
+step  189 | REMOVE      | removed support brick P69 - still stable
+step  190 | REMOVE      | removed support brick P68 - still stable
+step  191 | REMOVE      | removed support brick P67 - still stable
+step  192 | REMOVE      | removed support brick P66 - still stable
+step  193 | REMOVE      | removed support brick P65 - still stable
+step  194 | REMOVE      | removed support brick P64 - still stable
+step  195 | REMOVE      | removed support brick P63 - still stable
+step  196 | REMOVE      | removed support brick P62 - still stable
+step  197 | REMOVE      | removed support brick P61 - still stable
+step  198 | REMOVE      | removed support brick P60 - still stable
+step  199 | REMOVE      | removed support brick P59 - still stable
+step  200 | REMOVE      | removed support brick P58 - still stable
+step  201 | REMOVE      | removed support brick P57 - still stable
+step  202 | REMOVE      | removed support brick P56 - still stable
+step  203 | REMOVE      | removed support brick P55 - still stable
+step  204 | REMOVE      | removed support brick P54 - still stable
+step  205 | REMOVE      | removed support brick P53 - still stable
+step  206 | REMOVE      | removed support brick P52 - still stable
+step  207 | REMOVE      | removed support brick P51 - still stable
+step  208 | REMOVE      | removed support brick P50 - still stable
+step  209 | REMOVE      | removed support brick P49 - still stable
+step  210 | REMOVE      | removed support brick P48 - still stable
+step  211 | REMOVE      | removed support brick P47 - still stable
+step  212 | REMOVE      | removed support brick P46 - still stable
+step  213 | REMOVE      | removed support brick P45 - still stable
+step  214 | REMOVE      | removed support brick P44 - still stable
+step  215 | REMOVE      | removed support brick P43 - still stable
+step  216 | REMOVE      | removed support brick P42 - still stable
+step  217 | REMOVE      | removed support brick P41 - still stable
+step  218 | REMOVE      | removed support brick P40 - still stable
+step  219 | REMOVE      | removed support brick P39 - still stable
+step  220 | REMOVE      | removed support brick P38 - still stable
+step  221 | REMOVE      | removed support brick P37 - still stable
+step  222 | REMOVE      | removed support brick P36 - still stable
+step  223 | REMOVE      | removed support brick P35 - still stable
+step  224 | REMOVE      | removed support brick P34 - still stable
+step  225 | REMOVE      | removed support brick P33 - still stable
+step  226 | REMOVE      | removed support brick P32 - still stable
+step  227 | REMOVE      | removed support brick P31 - still stable
+step  228 | REMOVE      | removed support brick P30 - still stable
+step  229 | REMOVE      | removed support brick P29 - still stable
+step  230 | REMOVE      | removed support brick P28 - still stable
+step  231 | REMOVE      | removed support brick P27 - still stable
+step  232 | REMOVE      | removed support brick P26 - still stable
+step  233 | REMOVE      | removed support brick P25 - still stable
+step  234 | REMOVE      | removed support brick P24 - still stable
+step  235 | REMOVE      | removed support brick P23 - still stable
+step  236 | REMOVE      | removed support brick P22 - still stable
+step  237 | REMOVE      | removed support brick P21 - still stable
+step  238 | REMOVE      | removed support brick P20 - still stable
+step  239 | REMOVE      | removed support brick P19 - still stable
+step  240 | REMOVE      | removed support brick P18 - still stable
+step  241 | REMOVE      | removed support brick P17 - still stable
+step  242 | REMOVE      | removed support brick P16 - still stable
+step  243 | REMOVE      | removed support brick P15 - still stable
+step  244 | REMOVE      | removed support brick P14 - still stable
+step  245 | REMOVE      | removed support brick P13 - still stable
+step  246 | REMOVE      | removed support brick P12 - still stable
+step  247 | REMOVE      | removed support brick P11 - still stable
+step  248 | REMOVE      | removed support brick P10 - still stable
+step  249 | REMOVE      | removed support brick P9 - still stable
+step  250 | REMOVE      | removed support brick P8 - still stable
+step  251 | REMOVE      | removed support brick P7 - still stable
+step  252 | REMOVE      | removed support brick P6 - still stable
+step  253 | REMOVE      | removed support brick P5 - still stable
+step  254 | REMOVE      | removed support brick P4 - still stable
+step  255 | REMOVE      | removed support brick P3 - still stable
+step  256 | REMOVE      | removed support brick P2 - still stable
+step  257 | REMOVE      | removed support brick P1 - still stable
+step  258 | REMOVE      | removed support brick P0 - still stable
+step  259 | DONE        | complete: 72 shell bricks; 3 pillars + 1 centering columns (104 temporary blocks) used and removed
